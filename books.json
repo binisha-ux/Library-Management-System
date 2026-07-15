@@ -1,0 +1,16 @@
+[
+    {
+        "title": "bini",
+        "author": "bini",
+        "year": 3,
+        "isbn": "bini",
+        "available": true
+    },
+    {
+        "title": "imsila",
+        "author": "imsila",
+        "year": 4,
+        "isbn": "imsila",
+        "available": true
+    }
+]
